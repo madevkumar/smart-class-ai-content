@@ -1,2 +1,2 @@
 # smart-class-ai-content
-smart-class-ai-content
+Repository for Smart Class AI content.
